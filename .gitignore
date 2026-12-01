@@ -1,0 +1,6 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# your data, when AskCharts runs from this folder: charts, settings, indicators, stores, passkeys
+/data/
+node_modules/
+.DS_Store
+.env
